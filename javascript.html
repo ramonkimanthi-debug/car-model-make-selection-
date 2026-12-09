@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>javascript</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Car Make Container -->
+  <div class="section-box car-make-box">
+    <p>Car Make</p>
+    <button onclick="document.getElementById('myImage').src='image/Car Make/Volvo.jpeg'">Volvo</button>
+    <img id="myImage" src="image/Car Make/Audi.jpeg" style="width:200px" alt="Selected Car Make">
+    <button onclick="document.getElementById('myImage').src='image/Car Make/Honda.jpeg'">Honda</button>
+    <button onclick="document.getElementById('myImage').src='image/Car Make/Mazda.jpeg'">Mazda</button>
+    <button onclick="document.getElementById('myImage').src='image/Car Make/Volkswagen.jpeg'">Volkswagen</button>
+    <button onclick="document.getElementById('myImage').src='image/Car Make/Toyota.jpeg'">Toyota</button>
+    <button onclick="document.getElementById('myImage').src='image/Car Make/Mercedes.jpeg'">Mercedes</button>
+    <button onclick="document.getElementById('myImage').src='image/Car Make/Audi.jpeg'">Audi</button>
+    <button onclick="document.getElementById('myImage').src='image/Car Make/BMW.jpeg'">BMW</button>
+  </div>
+
+  <!-- Car Model Container -->
+  <div class="section-box car-model-box">
+    <p>Car Model</p>
+    <img id="carModelDisplay" src="image/Car Model/Audi R8.jpeg" style="width:200px;" alt="Selected Car Model">
+    <br>
+    <button onclick="document.getElementById('carModelDisplay').src='image/Car Model/Subaru.jpeg'">Subaru</button>
+    <button onclick="document.getElementById('carModelDisplay').src='image/Car Model/Toyota Prado.jpeg'">Toyota Prado</button>
+    <button onclick="document.getElementById('carModelDisplay').src='image/Car Model/Volkswagen Golf R.jpeg'">Volkswagen Golf R</button>
+    <button onclick="document.getElementById('carModelDisplay').src='image/Car Model/Range Rover Vogue.jpeg'">Range Rover Vogue</button>
+    <button onclick="document.getElementById('carModelDisplay').src='image/Car Model/BMW M3 COMPETITION.jpeg'">BMW M3 COMPETITION</button>
+    <button onclick="document.getElementById('carModelDisplay').src='image/Car Model/Mercedes S class.jpeg'">Mercedes S class</button>
+    <button onclick="document.getElementById('carModelDisplay').src='image/Car Model/Audi R8.jpeg'">Audi R8</button>
+    <button onclick="document.getElementById('carModelDisplay').src='image/Car Model/Volvo XC-40.jpeg'">Volvo XC-40</button>
+    <button onclick="document.getElementById('carModelDisplay').src='image/Car Model/Honda CR-V.jpeg'">Honda CR-V</button>
+  </div>
+
+  <!-- Mathematical / Calculator Container -->
+  <div class="section-box math-box">
+    <p>Calculator</p>
+    <p>Enter the First number : <input placeholder="first number" id="first"></p>
+    <p>Enter the Second number: <input id="second"></p>
+    <p><button onclick="add()">Add</button></p>
+    <p><button onclick="subtract()">subtract</button></p>
+    <p><button onclick="division()">division</button></p>
+    <p><input id="answer"></p>
+    <p><button onclick="document.getElementById('answer').value = ''">Clear Fields</button></p>
+  </div>
+
+</body>
+</html>
